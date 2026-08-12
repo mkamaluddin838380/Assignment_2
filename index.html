@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        body{background-color: #57d655;}
+
+       
+
+        img{border-radius: 10px;}
+
+        .a{text-align: center;
+           color: white;
+           font-family: arial;}
+
+        .b{background-color: white;}   
+
+        .c{text-align: center;}
+
+        .green{color: #57d655;
+              font-size: 18px;
+              font-family: arial;
+              margin-left: 25px;
+            margin-right: 20px;}
+
+        .blue{line-height: 23px;
+              color: rgb(80, 181, 249);
+              font-size: 18px;
+              font-family: arial;
+              margin-left: 25px;}  
+              
+        button{height: 35px;
+               width: 90%;
+               margin: 5px 15px 10px 15px;
+               background-color: rgb(80, 181, 249);
+               color: white;
+               border: none;} 
+               
+               .card {border-radius: 10px;
+                      margin: 20px;
+                      background-color: white;
+                      width: 500px;}
+
+   .cards { display: flex; flex-direction: row; justify-content: center; gap: 5px; }            
+             
+
+   #ab{margin-top: 65px;}
+#abc{margin-top: 30px;}
+    </style>
+
+</head>
+<body>
+
+    <a href="index.html">picture 1</a>
+    <a href="image2.html">picture 2</a>
+    <a href="image3.html">picture 3</a>
+    <a href="image4.html">picture 4</a>
+
+    <h1 class="a">How to create a "card" with CSS</h1>
+<div class="cards">
+        <div class="card">
+        <img src="indexpicture1.png" alt="" width="100%">
+
+        <h1 class="c">DevOps Card</h1>
+
+        <p class="green">DevOps is a collection of two words, "Development" and "Operations," representing a cultural approach that emphasizes collaboration between development and operations teams to streamline the entire software delivery lifecycle.</p>
+
+        <p class="blue">Continuous Integration (CI)<br>
+        Continuous Deployment (CD)<br>
+        Infrastructure as Code (IaC)</p>
+
+        <button id="abc">READ MORE...</button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="indexpicture2.png" alt="" width="100%">
+
+        <h1 class="c">Full Stack Developer Roadmap</h1>
+
+        <p class="green">A comprehensive roadmap for becoming a full stack developer, covering various technologies and skills required in both front-end and back-end development.</p>
+
+        <p class="blue">HTML/CSS<br>
+        JavaScript<br>
+        Node.js</p>
+
+        <button  id="ab">READ MORE...</button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="indexpicture3.png" alt="" width="100%">
+
+        <h1 class="c">Web Development Trends</h1>
+
+        <p class="green">Explore the latest trends in web development, including advancements in technologies, frameworks, and best practices shaping the future of web development.</p>
+
+        <p class="blue">Progressive Web Apps (PWAs)<br>
+        Serverless Architecture<br>
+        Single Page Applications (SPAs)</p>
+        
+        <button>READ MORE...</button>
+
+    </div>
+</div>
+
+   
+</body>
+</html>
